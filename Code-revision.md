@@ -40,7 +40,7 @@ General:
   Las 3 guardas iguales (no olvidar el comentario final
 
 - Los includes necesarios:
-  Que no sobre ningun include y que no falte, puede darse el caso de que compile correctamente pero falte un include, el tipico que falta suele ser <cstdint> que define uint64.
+  Que no sobre ningun include y que no falte, puede darse el caso de que compile correctamente pero falte un include, el tipico que falta suele ser "<cstdint>" que define uint64.
 
 - Las clases y sus interfaces tiene comentarios doxygen
 
