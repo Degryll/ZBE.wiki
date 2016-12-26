@@ -86,7 +86,7 @@ Buenas prácticas:
   Las funciones `operator=`, `operator+=`, etc... devuelven una referencia
   a la clase:
 
-     MyClass& operator=(const Mayclass& rhs) {... return (*this);}
+      MyClass& operator=(const Mayclass& rhs) {... return (*this);}
 
 - Si ves un casting, pide explicaciones.
 
