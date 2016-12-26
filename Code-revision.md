@@ -85,6 +85,7 @@ Buenas prácticas:
 - Los operadores de asignación devuelven una referencia a `*this` (ecpp #10).
   Las funciones `operator=`, `operator+=`, etc... devuelven una referencia
   a la clase:
+
      MyClass& operator=(const Mayclass& rhs) {... return (*this);}
 
 - Si ves un casting, pide explicaciones.
