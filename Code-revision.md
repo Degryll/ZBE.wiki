@@ -58,6 +58,12 @@ General:
   por ejemplo cuando un test comprueba varias clases, en tal caso, 
   añadir un comentario que lo indique.
 
+  Por ejemplo, si el fichero se llama MiClase, se espera que el test esté en MiClaseTest.cpp.
+  Puede darse el caso de que una clase se pruebe en más de un test, el manager de eventos de tiempo
+  se prueba individualmente en su propio test (TimeEventManagerTest.cpp) pero también en conjunto con
+  El resto de generators y handlers, en cuyo caso habrá que comentar todos los test en los que se prueba
+  (incluido el TimeEventManagerTest.cpp).
+
 Errores comunes:  
 - Empareja new con delete:
   Si en el código hay un new, busca el delete correspondiente y viceversa.
