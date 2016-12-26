@@ -5,7 +5,7 @@ General:
 - Las guardas #define están bien escritas.  
 - Los includes necesarios.  
 - Las clases y sus interfaces tiene comentarios doxygen.  
-- La llave que cierra "namespace zbe {" será "}  // namespace zbe".  
+- La llave que cierra `namespace zbe {` será `}  // namespace zbe`.  
 - Tiene un test asociado.  
 
 Errores comunes:  
@@ -13,7 +13,7 @@ Errores comunes:
 - Verificar que en la clase base, el destructor es virtual (ecpp #7).  
 
 Buenas prácticas:  
-- Todo return no vacio, su devolución va entre ().  
+- Todo return no vacio, su devolución va entre `()`.  
 - Utilizar const siempre que se pueda (ecpp #2).  
 - En los constructores, la lista de inicializadores contiene todos los atributos (ecpp #4).  
 - Los operadores de asignación devuelven una referencia a *this (ecpp #10).  
@@ -35,7 +35,7 @@ General:
 >     */
 
 - Las guardas #define están bien escritas:
-  Tienen la ruta completa desde ZBE_
+  Tienen la ruta completa desde `ZBE_`
   Todo en mayusculas  
   Las 3 guardas iguales (no olvidar el comentario final
 
@@ -50,7 +50,7 @@ General:
 
 - Las clases y sus interfaces tiene comentarios doxygen
 
-- La llave que cierra "namespace zbe {" será "}  // namespace zbe".
+- La llave que cierra `namespace zbe {` será `}  // namespace zbe`.
 
 - Tiene un test asociado:
   Si se define algo más que una constante o una interfaz, ha de haber un test.
@@ -58,17 +58,17 @@ General:
   por ejemplo cuando un test comprueba varias clases, en tal caso, 
   añadir un comentario que lo indique.
 
-  Por ejemplo, si el fichero se llama MiClase, se espera que el test esté en MiClaseTest.cpp.
+  Por ejemplo, si el fichero se llama `MiClase`, se espera que el test esté en `MiClaseTest.cpp`.
   Puede darse el caso de que una clase se pruebe en más de un test, el manager de eventos de tiempo
-  se prueba individualmente en su propio test (TimeEventManagerTest.cpp) pero también en conjunto con
+  se prueba individualmente en su propio test (`TimeEventManagerTest.cpp`) pero también en conjunto con
   El resto de generators y handlers, en cuyo caso habrá que comentar todos los test en los que se prueba
-  (incluido el TimeEventManagerTest.cpp).
+  (incluido el `TimeEventManagerTest.cpp`).
 
 Errores comunes:  
 - Empareja new con delete:
-  Si en el código hay un new, busca el delete correspondiente y viceversa.
-  Si se usa new[] se usará delete[].
-  Preguntar por la idoneidad de usar shared_ptr.
+  Si en el código hay un `new`, busca el `delete` correspondiente y viceversa.
+  Si se usa `new[]` se usará `delete[]`.
+  Preguntar por la idoneidad de usar `shared_ptr`.
 
 - Verificar que en la clase base, el destructor es virtual (ecpp #7).
   Si la clase a analizar hereda de otra, asegurarse que esa otra
@@ -76,16 +76,16 @@ Errores comunes:
   Si una clase tiene funciones virtuales, su destructor es virtual.
 
 Buenas prácticas:  
-- Todo return no vacio, su devolución va entre ().
+- Todo return no vacio, su devolución va entre `()`.
 
-- Utilizar const siempre que se pueda (ecpp #2).
+- Utilizar `const` siempre que se pueda (ecpp #2).
 
 - En los constructores, la lista de inicializadores contiene todos los atributos (ecpp #4).
 
-- Los operadores de asignación devuelven una referencia a *this (ecpp #10).
-  Las funciones operator=, operator+=, etc... devuelven una referencia
+- Los operadores de asignación devuelven una referencia a `*this` (ecpp #10).
+  Las funciones `operator=`, `operator+=`, etc... devuelven una referencia
   a la clase:
-  MyClass& operator=(const Mayclass& rhs) {... return (*this);}
+     MyClass& operator=(const Mayclass& rhs) {... return (*this);}
 
 - Si ves un casting, pide explicaciones.
 
