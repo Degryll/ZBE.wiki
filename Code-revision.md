@@ -6,7 +6,8 @@ General:
 - Los includes necesarios.  
 - Las clases y sus interfaces tiene comentarios doxygen.  
 - La llave que cierra `namespace zbe {` será `}  // namespace zbe`.  
-- Tiene un test asociado.  
+- Tiene un test asociado.
+- Todo test está en su espacio de nombre.
 
 Errores comunes:  
 - Empareja new con delete.  
@@ -63,6 +64,8 @@ General:
   se prueba individualmente en su propio test (`TimeEventManagerTest.cpp`) pero también en conjunto con
   El resto de generators y handlers, en cuyo caso habrá que comentar todos los test en los que se prueba
   (incluido el `TimeEventManagerTest.cpp`).
+
+- Todo test tiene su espacio de nombre para evitar colisiones en las clases auxiliares que se crean.
 
 Errores comunes:  
 - Empareja new con delete:
