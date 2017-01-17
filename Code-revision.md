@@ -18,7 +18,8 @@ Buenas prácticas:
 - Utilizar const siempre que se pueda (ecpp #2).  
 - En los constructores, la lista de inicializadores contiene todos los atributos (ecpp #4).  
 - Los operadores de asignación devuelven una referencia a *this (ecpp #10).  
-- Si ves un casting, pide explicaciones.  
+- Si ves un casting, pide explicaciones.
+- Cuidado con las funciones inline, especialmente las implicitamente inline.
 
 ------------------------------------------------------------------------
 
@@ -92,5 +93,9 @@ Buenas prácticas:
       MyClass& operator=(const Mayclass& rhs) {... return (*this);}
 
 - Si ves un casting, pide explicaciones.
+
+- Cuidado con las funciones inline, especialmente las implicitamente inline.
+  Los funciones declaradas dentro de class name { ... }; son declaradas inline implicitamente.
+  Solo funciones sencillas tipo getters y setters. Cuidado con los constructores y destructores aparentemente vacios (no lo están). Ante dudas, pide explicaciones.
 
 [..Back](https://github.com/Degryll/ZBE/wiki)
