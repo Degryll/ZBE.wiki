@@ -96,7 +96,7 @@ Buenas prácticas:
 
 - Cuidado con las funciones inline, especialmente las implicitamente inline.
   
-  Las funciones declaradas dentro de class name { ... }; son declaradas inline implicitamente.
+  Las funciones declaradas dentro de `class name { ... };` son declaradas inline implicitamente.
   Solo funciones sencillas tipo getters y setters. Cuidado con los constructores y destructores aparentemente vacios (no lo están). Ante dudas, pide explicaciones.
 
 [..Back](https://github.com/Degryll/ZBE/wiki)
