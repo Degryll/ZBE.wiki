@@ -7,6 +7,6 @@
 
 #### Brainstorming
 
-- [Wishfull thinking](https://github.com/Degryll/ZBE/wiki/Wishfull-thinking)
+- [Wishful thinking](https://github.com/Degryll/ZBE/wiki/Wishfull-thinking)
 
 [..Back](https://github.com/Degryll/ZBE/wiki)
