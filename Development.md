@@ -9,4 +9,6 @@
 
 - [Wishful thinking](https://github.com/Degryll/ZBE/wiki/Wishful-thinking)
 
+#### Miscelaneous
+
 [..Back](https://github.com/Degryll/ZBE/wiki)
