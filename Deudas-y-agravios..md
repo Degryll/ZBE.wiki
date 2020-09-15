@@ -1,19 +1,14 @@
 
-| Tables   |      Are      |  Cool |
-|----------|:-------------:|------:|
-| col 1 is |  left-aligned | $1600 |
-| col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
-
-
-|"PERSONA"| DEBE | PAGADO |
-|LUDO|||
-|DEGRYLL||
-|BATIS||
+| Ente     |      DEBE     |  HABER |
+|----------|:-------------:|-------:|
+| Ludo     |            1  |     0  |
+| Degryll  |            0  |     0  |
+| Batis    |            0  |     0  |
 
 AGRAVIOS:
-LUDO:
 
-DEGRYLL:
+- Ludo: El 20200915 pidio empezar antes (lamlataf) y terminar antes de la hora (fatalmal)
 
-BATIS:
+- Degryll:
+
+- Batis:
