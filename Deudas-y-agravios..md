@@ -22,10 +22,10 @@
 
 AGRAVIOS:
 
-- Ludo: 
+- Ludo: \
 --El 20200915 pidio empezar antes (lamlataf) y terminar antes de la hora (fatalmal)\
---El 20200921 se saltó la sesión por ir con Mel EN CONFINAMIENTO (uf...) un euro y un capón.... 
+--El 20200921 se saltó la sesión por ir con Mel EN CONFINAMIENTO (uf...) un euro y un capón.... \
 
-- Degryll:
+- Degryll:\
 
-- Batis:
+- Batis:\
