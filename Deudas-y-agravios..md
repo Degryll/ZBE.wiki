@@ -5,7 +5,7 @@
 2. El que no pueda estar en una sesión de programación afloja 1€.
 * Si más de uno no puede, todos los que no puedan aflojan.
 * Si se adelanta o retrasa la sesión dentro del mismo día, se acepta como no falta.
-* En caso de duda, los miembros que no hayan provocado en la falta deciden.
+* En caso de duda, los miembros que no hayan faltado deciden.
 3. Sesiones extraordinarias mayoritarias
 * Los participantes en una extraordinaria mayoritaria se reservan el derecho a exijir 0.50c al los miembros faltantes.
 
