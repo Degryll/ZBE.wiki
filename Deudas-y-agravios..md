@@ -12,21 +12,23 @@
 
 | Ente     |      DEBE     |  HABER |
 |----------|:-------------:|-------:|
-| Ludo     |            3  |     0  |
+| Ludo     |            4  |     0  |
 | Degryll  |            0  |     0  |
-| Batis    |            0  |     0  |
+| Batis    |            1  |     0  |
 
 |    Total    |      Gastado       |
 |-------------|:------------------:|
-| 3           |                 0  |
+| 5           |                 0  |
 
 AGRAVIOS:
 
 - Ludo: \
 --El 20200915 pidio empezar antes (lamlataf) y terminar antes de la hora (fatalmal)\
 --El 20200921 se saltó la sesión por ir con Mel (uf...) un euro y un capón.... \
---El 20201020 se salta la sesión sin avisar (Con Mel también, que cosas)
+--El 20201020 se salta la sesión sin avisar (Con Mel también, que cosas)\
+--El 20201102 se va por ahí de pingo, porque es festivo, como si no fuese lunes
 
 - Degryll:
 
 - Batis:
+--El 20201102 se va por ahí de pingo, porque es festivo, como si no fuese lunes
