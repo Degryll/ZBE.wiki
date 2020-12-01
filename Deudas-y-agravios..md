@@ -29,7 +29,7 @@ AGRAVIOS:
 --El 20201102 se va por ahí de pingo, porque es festivo, como si no fuese lunes\
 --El 20201117 Mel (si lo pongo muchas veces seguidas parecerá el correcaminos)\
 --El 20201119 Se comió una torta\
---El 20201201 Tenía que currar (de lo que le pagan) a la hora de currar (gratis) pero ha pasado como dos horas de las de currar (cobrando) con Mel (cansino).
+--El 20201201 Tenía que currar (de lo que le pagan) a la hora de currar (gratis) pero había pasado como dos horas de las de currar (cobrando) con Mel (cansino).
 
 - Degryll:\
 --El 20201119 Se comió una torta\
