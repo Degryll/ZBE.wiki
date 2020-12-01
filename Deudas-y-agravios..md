@@ -14,11 +14,11 @@
 |----------|:-------------:|-------:|
 | Ludo     |            7  |     0  |
 | Degryll  |            2  |     0  |
-| Batis    |            2  |     0  |
+| Batis    |            3  |     0  |
 
 |    Total    |      Gastado       |
 |-------------|:------------------:|
-| 11          |                 0  |
+| 12          |                 0  |
 
 AGRAVIOS:
 
@@ -38,3 +38,4 @@ AGRAVIOS:
 - Batis: \
 --El 20201102 se va por ahí de pingo, porque es festivo, como si no fuese lunes\
 --El 20201119 Se comió una torta
+--El 20201201 Estaba para currar, pero no le gusta currar solo.
