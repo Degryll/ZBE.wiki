@@ -37,5 +37,5 @@ AGRAVIOS:
 
 - Batis: \
 --El 20201102 se va por ahí de pingo, porque es festivo, como si no fuese lunes\
---El 20201119 Se comió una torta
+--El 20201119 Se comió una torta\
 --El 20201201 Estaba para currar, pero no le gusta currar solo.
