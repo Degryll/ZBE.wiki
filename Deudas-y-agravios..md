@@ -12,13 +12,13 @@
 
 | Ente     |      DEBE     |  HABER |
 |----------|:-------------:|-------:|
-| Ludo     |            7  |     0  |
+| Ludo     |           10  |     0  |
 | Degryll  |            2  |     0  |
-| Batis    |            3  |     0  |
+| Batis    |            4  |     0  |
 
 |    Total    |      Gastado       |
 |-------------|:------------------:|
-| 12          |                 0  |
+| 16          |                 0  |
 
 AGRAVIOS:
 
@@ -29,7 +29,10 @@ AGRAVIOS:
 --El 20201102 se va por ahí de pingo, porque es festivo, como si no fuese lunes\
 --El 20201117 Mel (si lo pongo muchas veces seguidas parecerá el correcaminos)\
 --El 20201119 Se comió una torta\
---El 20201201 Tenía que currar (de lo que le pagan) a la hora de currar (gratis) pero había pasado como dos horas de las de currar (cobrando) con Mel (cansino).
+--El 20201201 Tenía que currar (de lo que le pagan) a la hora de currar (gratis) pero había pasado como dos horas de las de currar (cobrando) con Mel (cansino).\
+--El 20201207 Apañando su casa\
+--El 20201208 Pingo - Mel\
+--El 20201210 Pingo - Mel
 
 - Degryll:\
 --El 20201119 Se comió una torta\
@@ -38,4 +41,6 @@ AGRAVIOS:
 - Batis: \
 --El 20201102 se va por ahí de pingo, porque es festivo, como si no fuese lunes\
 --El 20201119 Se comió una torta\
---El 20201201 Estaba para currar, pero no le gusta currar solo.
+--El 20201207 Apañando casa hermano\
+--El 20201208 Pingo - Paco, Nuria, Angel, Monica, Juanky
+
