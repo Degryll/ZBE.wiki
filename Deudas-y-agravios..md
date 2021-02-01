@@ -12,13 +12,13 @@
 
 | Ente     |      DEBE     |  HABER |
 |----------|:-------------:|-------:|
-| Ludo     |           10  |     0  |
-| Degryll  |            2  |     0  |
-| Batis    |            4  |     0  |
+| Ludo     |           11  |     0  |
+| Degryll  |            3  |     0  |
+| Batis    |            5  |     0  |
 
 |    Total    |      Gastado       |
 |-------------|:------------------:|
-| 16          |                 0  |
+| 19          |                 0  |
 
 AGRAVIOS:
 
@@ -32,15 +32,18 @@ AGRAVIOS:
 --El 20201201 Tenía que currar (de lo que le pagan) a la hora de currar (gratis) pero había pasado como dos horas de las de currar (cobrando) con Mel (cansino).\
 --El 20201207 Apañando su casa\
 --El 20201208 Pingo - Mel\
---El 20201210 Pingo - Mel
+--El 20201210 Pingo - Mel\
+--El 20200201 Pegándose con el ordenador. Va ganando el ordenador
 
 - Degryll:\
 --El 20201119 Se comió una torta\
---El 20201201 Tenía que currar (de lo que le pagan) a la hora de currar (gratis)
+--El 20201201 Tenía que currar (de lo que le pagan) a la hora de currar (gratis)\
+--El 20200201 Tesis, peliculón
 
 - Batis: \
 --El 20201102 se va por ahí de pingo, porque es festivo, como si no fuese lunes\
 --El 20201119 Se comió una torta\
 --El 20201207 Apañando casa hermano\
---El 20201208 Pingo - Paco, Nuria, Angel, Monica, Juanky
+--El 20201208 Pingo - Paco, Nuria, Angel, Monica, Juanky\
+--El 20200201 Dolor de diente. Horreur.
 
