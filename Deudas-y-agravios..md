@@ -12,8 +12,8 @@
 
 | Ente     |      DEBE     |  HABER |
 |----------|:-------------:|-------:|
-| Ludo     |           11  |     0  |
-| Degryll  |            3  |     0  |
+| Ludo     |           17  |     0  |
+| Degryll  |            4  |     0  |
 | Batis    |            5  |     0  |
 
 |    Total    |      Gastado       |
@@ -31,14 +31,21 @@ AGRAVIOS:
 --El 20201119 Se comió una torta\
 --El 20201201 Tenía que currar (de lo que le pagan) a la hora de currar (gratis) pero había pasado como dos horas de las de currar (cobrando) con Mel (cansino).\
 --El 20201207 Apañando su casa\
+--El 20201217 Red (Peliculón)\
 --El 20201208 Pingo - Mel\
 --El 20201210 Pingo - Mel\
---El 20200201 Pegándose con el ordenador. Va ganando el ordenador
+--El 20210201 Pegándose con el ordenador. Va ganando el ordenador
+--El 20210318 Vago
+--?
+--El 20210401 Hizo vida de finde y no llegó
+--El 20212407 Vago
+--El 20210415 Pasa del tema.
 
 - Degryll:\
 --El 20201119 Se comió una torta\
 --El 20201201 Tenía que currar (de lo que le pagan) a la hora de currar (gratis)\
 --El 20200201 Tesis, peliculón
+--El 20210401 Hace el vago
 
 - Batis: \
 --El 20201102 se va por ahí de pingo, porque es festivo, como si no fuese lunes\
