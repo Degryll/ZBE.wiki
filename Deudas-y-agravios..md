@@ -12,9 +12,9 @@
 
 | Ente     |      DEBE     |  HABER |
 |----------|:-------------:|-------:|
-| Ludo     |           18  |     0  |
+| Ludo     |           19  |     0  |
 | Degryll  |            4  |     0  |
-| Batis    |            5  |     0  |
+| Batis    |            6  |     0  |
 
 |    Total    |      Gastado       |
 |-------------|:------------------:|
@@ -40,7 +40,8 @@ AGRAVIOS:
 --El 20210401 Hizo vida de finde y no llegó\
 --El 20212407 Vago\
 --El 20210415 Pasa del tema.\
---El 20210426 Mel atonina.
+--El 20210426 Mel atonina.\
+--El 20210512 Migraña (excusas, buuuuh)
 
 - Degryll:\
 --El 20201119 Se comió una torta\
@@ -53,5 +54,6 @@ AGRAVIOS:
 --El 20201119 Se comió una torta\
 --El 20201207 Apañando casa hermano\
 --El 20201208 Pingo - Paco, Nuria, Angel, Monica, Juanky\
---El 20200201 Dolor de diente. Horreur.
+--El 20210201 Dolor de diente. Horreur.\
+--El 20210510 Comiéndome una torta.
 
