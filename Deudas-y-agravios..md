@@ -12,13 +12,13 @@
 
 | Ente     |      DEBE     |  HABER |
 |----------|:-------------:|-------:|
-| Ludo     |           19  |     0  |
+| Ludo     |           20  |     0  |
 | Degryll  |            4  |     0  |
 | Batis    |            6  |     0  |
 
 |    Total    |      Gastado       |
 |-------------|:------------------:|
-| 29          |                 0  |
+| 30          |                 0  |
 
 AGRAVIOS:
 
@@ -42,6 +42,7 @@ AGRAVIOS:
 --El 20210415 Pasa del tema.\
 --El 20210426 Mel atonina.\
 --El 20210512 Migraña (excusas, buuuuh)
+--El 20210518 Mel odices o Mel ocuentas (no confirmado)
 
 - Degryll:\
 --El 20201119 Se comió una torta\
