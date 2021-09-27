@@ -22,7 +22,7 @@
 
 AGRAVIOS:
 
-- Ludo: \
+- Ludo:\
 --El 20200915 pidio empezar antes (lamlataf) y terminar antes de la hora (fatalmal)\
 --El 20200921 se saltó la sesión por ir con Mel (uf...) un euro y un capón.... \
 --El 20201020 se salta la sesión sin avisar (Con Mel también, que cosas)\
@@ -42,19 +42,34 @@ AGRAVIOS:
 --El 20210415 Pasa del tema.\
 --El 20210426 Mel atonina.\
 --El 20210512 Migraña (excusas, buuuuh).\
---El 20210518 Mel odices o Mel ocuentas.
+--El 20210518 Mel odices o Mel ocuentas.\
+ESTRENADA NUEVA TEMPORADA DE EUROS\
+--El 20210821 El Escuadrón Suicida\
+--El 20210908 Free Guy\
+--El 20210915 Sang-Chi\
+--El 20210927 Cosas que hacer
 
 - Degryll:\
 --El 20201119 Se comió una torta\
 --El 20201201 Tenía que currar (de lo que le pagan) a la hora de currar (gratis)\
 --El 20200201 Tesis, peliculón\
---El 20210401 Hace el vago
+--El 20210401 Hace el vago\
+ESTRENADA NUEVA TEMPORADA DE EUROS\
+--El 20210821 El Escuadrón Suicida\
+--El 20210908 Free Guy\
+--El 20210915 Sang-Chi\
+--El 20210927 Cosas que hacer
 
-- Batis: \
+- Batis:\
 --El 20201102 se va por ahí de pingo, porque es festivo, como si no fuese lunes\
 --El 20201119 Se comió una torta\
 --El 20201207 Apañando casa hermano\
 --El 20201208 Pingo - Paco, Nuria, Angel, Monica, Juanky\
 --El 20210201 Dolor de diente. Horreur.\
---El 20210510 Comiéndome una torta.
+--El 20210510 Comiéndome una torta.\
+ESTRENADA NUEVA TEMPORADA DE EUROS\
+--El 20210821 El Escuadrón Suicida\
+--El 20210908 Free Guy\
+--El 20210915 Sang-Chi\
+--El 20210927 Cosas que hacer
 
