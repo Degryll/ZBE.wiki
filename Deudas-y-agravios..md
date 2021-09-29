@@ -12,13 +12,13 @@
 
 | Ente     |      DEBE     |  HABER |
 |----------|:-------------:|-------:|
-| Ludo     |           25  |     0  |
+| Ludo     |           26  |     0  |
 | Degryll  |            9  |     0  |
-| Batis    |           11  |     0  |
+| Batis    |           12  |     0  |
 
 |    Total    |      Gastado        |
 |-------------|:-------------------:|
-| 45          |                  0  |
+| 47          |                  0  |
 
 AGRAVIOS:
 
@@ -48,7 +48,8 @@ ESTRENADA NUEVA TEMPORADA DE EUROS\
 --El 20210908 Free Guy\
 --El 20210915 Sang-Chi\
 --El 20210927 Cosas que hacer\
---El 20210928 Dune
+--El 20210928 Dune\
+--El 20210929 Una buena causa
 
 - Degryll:\
 --El 20201119 Se comió una torta\
@@ -74,5 +75,6 @@ ESTRENADA NUEVA TEMPORADA DE EUROS\
 --El 20210908 Free Guy\
 --El 20210915 Sang-Chi\
 --El 20210927 Cosas que hacer\
---El 20210928 Dune
+--El 20210928 Dune\
+--El 20210929 Una buena causa
 
