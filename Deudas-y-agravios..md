@@ -12,13 +12,13 @@
 
 | Ente     |      DEBE     |  HABER |
 |----------|:-------------:|-------:|
-| Ludo     |           24  |     0  |
-| Degryll  |            8  |     0  |
-| Batis    |           10  |     0  |
+| Ludo     |           25  |     0  |
+| Degryll  |            9  |     0  |
+| Batis    |           11  |     0  |
 
-|    Total    |      Gastado       |
-|-------------|:------------------:|
-| 42          |                 0  |
+|    Total    |      Gastado        |
+|-------------|:-------------------:|
+| 45          |                  0  |
 
 AGRAVIOS:
 
@@ -47,7 +47,8 @@ ESTRENADA NUEVA TEMPORADA DE EUROS\
 --El 20210821 El Escuadrón Suicida\
 --El 20210908 Free Guy\
 --El 20210915 Sang-Chi\
---El 20210927 Cosas que hacer
+--El 20210927 Cosas que hacer\
+--El 20210928 Dune
 
 - Degryll:\
 --El 20201119 Se comió una torta\
@@ -58,7 +59,8 @@ ESTRENADA NUEVA TEMPORADA DE EUROS\
 --El 20210821 El Escuadrón Suicida\
 --El 20210908 Free Guy\
 --El 20210915 Sang-Chi\
---El 20210927 Cosas que hacer
+--El 20210927 Cosas que hacer\
+--El 20210928 Cosas que hacer
 
 - Batis:\
 --El 20201102 se va por ahí de pingo, porque es festivo, como si no fuese lunes\
@@ -71,5 +73,6 @@ ESTRENADA NUEVA TEMPORADA DE EUROS\
 --El 20210821 El Escuadrón Suicida\
 --El 20210908 Free Guy\
 --El 20210915 Sang-Chi\
---El 20210927 Cosas que hacer
+--El 20210927 Cosas que hacer\
+--El 20210928 Dune
 
