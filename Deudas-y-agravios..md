@@ -13,12 +13,12 @@
 | Ente     |      DEBE     |  HABER |
 |----------|:-------------:|-------:|
 | Ludo     |           26  |     0  |
-| Degryll  |           10  |     0  |
+| Degryll  |           11  |     0  |
 | Batis    |           12  |     0  |
 
 |    Total    |      Gastado        |
 |-------------|:-------------------:|
-| 48          |                  0  |
+| 49          |                  0  |
 
 AGRAVIOS:
 
@@ -62,7 +62,8 @@ ESTRENADA NUEVA TEMPORADA DE EUROS\
 --El 20210915 Sang-Chi\
 --El 20210927 Cosas que hacer\
 --El 20210928 Cosas que hacer\
---El 20211004 Cosas que hacer, que manía
+--El 20211004 Cosas que hacer, que manía\
+--El 20211005 Cosas que hacer 4. La venganza del cachopo.
 
 - Batis:\
 --El 20201102 se va por ahí de pingo, porque es festivo, como si no fuese lunes\
