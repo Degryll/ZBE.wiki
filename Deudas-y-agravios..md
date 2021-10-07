@@ -65,7 +65,7 @@ ESTRENADA NUEVA TEMPORADA DE EUROS\
 --El 20210928 Cosas que hacer\
 --El 20211004 Cosas que hacer, que manía\
 --El 20211005 Cosas que hacer 4. La venganza del cachopo\
---El 20211006 Cosas que hacer 5 y el reino de la cagalera de bisbal
+--El 20211006 Cosas que hacer 5. y el reino de la cagalera de bisbal
 
 - Batis:\
 --El 20201102 se va por ahí de pingo, porque es festivo, como si no fuese lunes\
