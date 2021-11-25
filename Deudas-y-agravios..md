@@ -12,17 +12,17 @@
 
 | Ente     |      DEBE     |  HABER |
 |----------|:-------------:|-------:|
-| Ludo     |           31  |     0  |
+| Ludo     |           32  |     0  |
 | Degryll  |           19  |     0  |
 | Batis    |           16  |     0  |
 
 |    Total    |      Gastado        |
 |-------------|:-------------------:|
-| 66          |                  0  |
+| 67          |                  0  |
 
 AGRAVIOS:
 
-# Ludo:\
+### Ludo:
 - El 20200915 pidio empezar antes (lamlataf) y terminar antes de la hora (fatalmal)\
 - El 20200921 se saltó la sesión por ir con Mel (uf...) un euro y un capón.... \
 - El 20201020 se salta la sesión sin avisar (Con Mel también, que cosas)\
@@ -50,12 +50,13 @@ AGRAVIOS:
 - El 20210928 Dune\
 - El 20210929 Una buena causa\
 - El 20211006 Pollo no tan pollo\
+- El 20211110 No llegó\
 - El 20211116 Vagueo porque si\
 - El 20211117 Tanatorio\
 - El 20211124 Eternals\
 - El 20211125 Vago
 
-# Degryll:\
+### Degryll:
 - El 20201119 Se comió una torta\
 - El 20201201 Tenía que currar (de lo que le pagan) a la hora de currar (gratis)\
 - El 20200201 Tesis, peliculón\
@@ -76,7 +77,7 @@ AGRAVIOS:
 - El 20211124 Cosas que hacer 11. Ni el Titanic\
 - El 20211125 Cosas que hacer 10. No se contar
 
-# Batis:\
+### Batis:
 - El 20201102 se va por ahí de pingo, porque es festivo, como si no fuese lunes\
 - El 20201119 Se comió una torta\
 - El 20201207 Apañando casa hermano\
