@@ -12,13 +12,13 @@
 
 | Ente     |      DEBE     |  HABER |
 |----------|:-------------:|-------:|
-| Ludo     |           27  |     0  |
-| Degryll  |           12  |     0  |
-| Batis    |           12  |     0  |
+| Ludo     |           31  |     0  |
+| Degryll  |           19  |     0  |
+| Batis    |           16  |     0  |
 
 |    Total    |      Gastado        |
 |-------------|:-------------------:|
-| 51          |                  0  |
+| 66          |                  0  |
 
 AGRAVIOS:
 
@@ -50,7 +50,11 @@ ESTRENADA NUEVA TEMPORADA DE EUROS\
 --El 20210927 Cosas que hacer\
 --El 20210928 Dune\
 --El 20210929 Una buena causa\
---El 20211006 Pollo no tan pollo
+--El 20211006 Pollo no tan pollo\
+--El 20211116 Vagueo porque si\
+--El 20211117 Tanatorio\
+--El 20211124 Eternals\
+--El 20211125 Vago\
 
 - Degryll:\
 --El 20201119 Se comió una torta\
@@ -65,7 +69,14 @@ ESTRENADA NUEVA TEMPORADA DE EUROS\
 --El 20210928 Cosas que hacer\
 --El 20211004 Cosas que hacer, que manía\
 --El 20211005 Cosas que hacer 4. La venganza del cachopo\
---El 20211006 Cosas que hacer 5. y el reino de la cagalera de bisbal
+--El 20211006 Cosas que hacer 5. y el reino de la cagalera de bisbal\
+--El 20211116 Cosas que hacer 6. El imperio contra Paca\
+--El 20211117 Cosas que hacer 7. Los tomates asesinos se comen Francia\
+--El 20211118 Cosas que hacer 8. El retorno del juancar\
+--El 20211122 Cosas que hacer 9. Y los dinosaurios esos\
+--El 20211123 Cosas que hacer 10. 28 ratos después\
+--El 20211124 Cosas que hacer 11. Ni el Titanic\
+--El 20211125 Cosas que hacer 10. No se contar\
 
 - Batis:\
 --El 20201102 se va por ahí de pingo, porque es festivo, como si no fuese lunes\
@@ -80,5 +91,8 @@ ESTRENADA NUEVA TEMPORADA DE EUROS\
 --El 20210915 Sang-Chi\
 --El 20210927 Cosas que hacer\
 --El 20210928 Dune\
---El 20210929 Una buena causa
-
+--El 20210929 Una buena causa\
+--El 20211117 Tanatorio\
+--El 20211123 Membrillación\
+--El 20211124 Eternals\
+--El 20211125 Vago\
