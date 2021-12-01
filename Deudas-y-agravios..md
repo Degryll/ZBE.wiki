@@ -12,13 +12,13 @@
 
 | Ente     |      DEBE     |  HABER |
 |----------|:-------------:|-------:|
-| Ludo     |           32  |     0  |
-| Degryll  |           19  |     0  |
+| Ludo     |           33  |     0  |
+| Degryll  |           20  |     0  |
 | Batis    |           16  |     0  |
 
 |    Total    |      Gastado        |
 |-------------|:-------------------:|
-| 67          |                  0  |
+| 69          |                  0  |
 
 AGRAVIOS:
 
@@ -54,7 +54,8 @@ AGRAVIOS:
 - El 20211116 Vagueo porque si\
 - El 20211117 Tanatorio\
 - El 20211124 Eternals\
-- El 20211125 Vago
+- El 20211125 Vago\
+- El 20211130 El hombre migraña: Sin camino al analgésico 
 
 ### Degryll:
 - El 20201119 Se comió una torta\
@@ -75,7 +76,8 @@ AGRAVIOS:
 - El 20211122 Cosas que hacer 9. Y los dinosaurios esos\
 - El 20211123 Cosas que hacer 10. 28 ratos después\
 - El 20211124 Cosas que hacer 11. Ni el Titanic\
-- El 20211125 Cosas que hacer 10. No se contar
+- El 20211125 Cosas que hacer 10. No se contar\
+- El 20211201 Cosas que hacer 12. Virgen santísima, hostia la tapa que no la he levantao.
 
 ### Batis:
 - El 20201102 se va por ahí de pingo, porque es festivo, como si no fuese lunes\
