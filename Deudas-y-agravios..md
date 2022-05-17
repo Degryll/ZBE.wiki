@@ -12,13 +12,13 @@
 
 | Ente     |      DEBE     |  HABER |
 |----------|:-------------:|-------:|
-| Ludo     |           33  |     0  |
-| Degryll  |           20  |     0  |
-| Batis    |           16  |     0  |
+| Ludo     |           47  |     0  |
+| Degryll  |           27  |     0  |
+| Batis    |           24  |     0  |
 
 |    Total    |      Gastado        |
 |-------------|:-------------------:|
-| 69          |                  0  |
+| 98          |                  0  |
 
 AGRAVIOS:
 
@@ -55,7 +55,22 @@ AGRAVIOS:
 - El 20211117 Tanatorio\
 - El 20211124 Eternals\
 - El 20211125 Vago\
-- El 20211130 El hombre migraña: Sin camino al analgésico 
+- El 20211130 El hombre migraña: Sin camino al analgésico
+- El 20211206 
+- El 20211220 
+- El 20220107 
+- El 20220118 
+- El 20220202 
+- El 20220221 Cine
+- El 20220224 
+- El 20220301 
+- El 20220321 Currando
+- El 20220330 
+- El 20220411 
+- El 20220421 
+- El 20220425 Bricolaje
+- El 20220504 Dumbledore
+
 
 ### Degryll:
 - El 20201119 Se comió una torta\
@@ -78,6 +93,13 @@ AGRAVIOS:
 - El 20211124 Cosas que hacer 11. Ni el Titanic\
 - El 20211125 Cosas que hacer 10. No se contar\
 - El 20211201 Cosas que hacer 12. Virgen santísima, hostia la tapa que no la he levantao.
+- El 20211208 
+- El 20211214 
+- El 20211215 
+- El 20211220 
+- El 20220107 
+- El 20220221 Cine
+- El 20220425 
 
 ### Batis:
 - El 20201102 se va por ahí de pingo, porque es festivo, como si no fuese lunes\
@@ -96,3 +118,11 @@ AGRAVIOS:
 - El 20211123 Membrillación\
 - El 20211124 Eternals\
 - El 20211125 Vago
+- El 20211215 
+- El 20220107 
+- El 20220202 Cine
+- El 20220221 Cine
+- El 20220309 Cansao
+- El 20220406 
+- El 20220420 
+- El 20220504 Dumbledore
