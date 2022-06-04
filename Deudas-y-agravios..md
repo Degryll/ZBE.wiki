@@ -12,13 +12,17 @@
 
 | Ente     |      DEBE     |  HABER |
 |----------|:-------------:|-------:|
-| Ludo     |           48  |     0  |
-| Degryll  |           27  |     0  |
-| Batis    |           25  |     0  |
+| Ludo     |           0   |    48  |
+| Degryll  |           7   |    20  |
+| Batis    |           11  |    14  |
 
 |    Total    |      Gastado        |
 |-------------|:-------------------:|
-| 100         |                  0  |
+| 100         |              82,40  |
+| 17,60       |                     |
+
+DESAGRAVIOS:
+CACHOPO PARA TRES (DOS CACHOPOS, CHORICILLOS A LA SIDRA, PIMIENTOS, CAFÉS) : 
 
 AGRAVIOS:
 
