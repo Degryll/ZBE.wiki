@@ -70,6 +70,7 @@ AGRAVIOS:
 - El 20220421 
 - El 20220425 Bricolaje
 - El 20220504 Dumbledore
+- El 20220518 Doctor Strange 2
 
 
 ### Degryll:
@@ -126,3 +127,5 @@ AGRAVIOS:
 - El 20220406 
 - El 20220420 
 - El 20220504 Dumbledore
+- El 20220518 Doctor Strange 2
+
