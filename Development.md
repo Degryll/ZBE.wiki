@@ -4,6 +4,7 @@
 
 - [Code revision](https://github.com/Degryll/ZBE/wiki/Code-revision)
 - [Date and Time Format](https://github.com/Degryll/ZBE/wiki/Date-and-time-format)
+- [New developements](https://github.com/Degryll/ZBE/wiki/New-developements)
 
 #### Brainstorming
 
