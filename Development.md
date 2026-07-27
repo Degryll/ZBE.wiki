@@ -1,5 +1,9 @@
 [..Back](https://github.com/Degryll/ZBE/wiki)
 
+#### Instalation
+
+- [Windows Msys2](https://github.com/Degryll/ZBE/wiki/Windows-Msys2-instalation)
+
 #### Coding Rules
 
 - [Code revision](https://github.com/Degryll/ZBE/wiki/Code-revision)
