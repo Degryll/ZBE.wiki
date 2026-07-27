@@ -17,3 +17,8 @@ pacman -S --needed \
     mingw-w64-ucrt-x86_64-gcovr \
     git
 
+- Añadir al path:
+
+C:\msys64\ucrt64\bin
+C:\msys64\usr\bin
+
